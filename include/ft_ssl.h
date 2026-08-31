@@ -6,14 +6,25 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdarg.h>
+#include <string.h>
 
+
+
+typedef struct s_data
+{
+    char **argv;
+    int ac;
+    int option;
+
+} t_data;
 
 //--------------------------------------------
 // ------------------ parser -----------------
 //--------------------------------------------
-int input_check(int ac, char **av, int fd);
+int input_check(int ac, char **av, t_data *data);
 int setup_fd(char **av);
-char *display(int fd, char *string); 
+void display(char *string); 
+void check_option(char **av, t_data *data);
 
 
 
