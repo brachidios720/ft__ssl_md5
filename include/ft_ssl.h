@@ -7,15 +7,18 @@
 #include <stdlib.h>
 #include <stdarg.h>
 #include <string.h>
-
+#include <stdbool.h>
 
 
 typedef struct s_data
 {
-    char **argv;
+    char string_to_convert;
     int ac;
-    int option;
-
+    int *option;
+    bool p;
+    bool q;
+    bool r;
+    
 } t_data;
 
 //--------------------------------------------
